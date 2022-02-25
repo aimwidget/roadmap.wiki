@@ -7,7 +7,7 @@
 - Add user guide
 - Redesign APP icon
 
-## Alpha 1 [done!,2022.2.25] :heavy_check_mark:
+## Alpha 1 
 
 - Design widget store framework for Wechat app
 - Full sponsor & APP feature
@@ -15,3 +15,5 @@
 - NLP/Cache/Socket/Messaging services for endpoint
 - Game background theme design
 - :clap: Checkin ,First LBS widget release
+
+:heavy_check_mark: 2022.2.25
