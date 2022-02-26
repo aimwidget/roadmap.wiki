@@ -6,6 +6,7 @@
 - Adjust main page ui
 - Add user guide
 - Redesign APP icon
+- Share index link
 
 ## Alpha 1 
 
