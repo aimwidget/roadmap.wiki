@@ -1,5 +1,8 @@
 # Roadmap
 
+## Beta 3
+- Redesign font-end architecture,`use mobx for state management` and `url routing` https://github.com/aimwidget/taro-cover/issues/41
+
 ## Beta 2
 - Add `profile` widget
 
