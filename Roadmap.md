@@ -1,14 +1,21 @@
 # Alpha Roadmap
 
+## Alpha 4
+- Add turntable,redpacket,puzzle widgets
+- :bug: fix some bugs
+
 ## Alpha 3
 - Adjust cover ui
 - Adjust icon animation
+- Add panduola widget
+
 :heavy_check_mark: 2022.3.2
 
 
 ## Alpha 2
 - Adjust main page ui
 - Share index link
+
 :heavy_check_mark: 2022.3.1
 
 ## Alpha 1 
