@@ -1,4 +1,12 @@
-# Alpha Roadmap
+# Roadmap
+
+## Beta 2
+- Add `profile` widget
+
+## Beta 1
+- New theme for travel UI
+- Redesign app icon
+- Add `about us` widget
 
 ## Alpha 4
 - Add turntable,redpacket,puzzle widgets
