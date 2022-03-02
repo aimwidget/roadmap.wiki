@@ -1,10 +1,15 @@
 # Alpha Roadmap
 
+## Alpha 3
+- Adjust cover ui
+- Adjust icon animation
+:heavy_check_mark: 2022.3.2
 
 
-## Alpha 2 [todo]
+## Alpha 2
 - Adjust main page ui
 - Share index link
+:heavy_check_mark: 2022.3.1
 
 ## Alpha 1 
 
